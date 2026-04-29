@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all Havenly Estates buy and rent properties.">
+  <title>All Properties | Havenly Estates</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="listing-page">
+  <header class="site-header scrolled" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Havenly Estates home">
+        <span class="brand-mark">H</span>
+        <span>Havenly Estates</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="index.html#properties">Home</a>
+        <a href="#buy">Buy</a>
+        <a href="#rent">Rent</a>
+        <a href="index.html#services">Services</a>
+        <a class="nav-cta" href="index.html#contact">Book a Tour</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="properties-hero">
+      <p class="eyebrow">Complete Inventory</p>
+      <h1>Browse all available homes for buying and renting.</h1>
+      <p>Explore 19 curated properties split into dedicated buy and rent sections, with pricing, location, bedrooms, baths, and square footage at a glance.</p>
+    </section>
+
+    <section class="section inventory-section" id="buy">
+      <div class="inventory-label">
+        <div>
+          <p class="eyebrow">Buy Properties</p>
+          <h2>9 homes for sale</h2>
+        </div>
+        <span>Buy / Own</span>
+      </div>
+
+      <form class="search-panel inventory-search" data-target="#buy" aria-label="Buy property search">
+        <label>
+          <span>Location</span>
+          <input type="text" placeholder="City, neighborhood, ZIP" aria-label="Buy location">
+        </label>
+        <label>
+          <span>Property Type</span>
+          <select aria-label="Buy property type">
+            <option>House</option>
+            <option>Villa</option>
+            <option>Townhome</option>
+            <option>Apartment</option>
+          </select>
+        </label>
+        <label>
+          <span>Budget</span>
+          <select aria-label="Buy budget">
+            <option>All</option>
+            <option>$450k - $750k</option>
+            <option>$750k - $1.2M</option>
+            <option>$1.2M - $2M</option>
+            <option>$2M+</option>
+          </select>
+        </label>
+        <button type="submit">Search Buy Homes</button>
+      </form>
+      <p class="search-result-note" aria-live="polite"></p>
+
+      <div class="property-grid">
+        <article class="property-card" data-type="sale">
+          <img src="images/32-photo-1600607687939-ce8a6c25118c-w900.jpg" alt="Contemporary home with warm exterior lighting">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$1,245,000</strong></div>
+            <h3>Oakridge Modern Residence</h3>
+            <p>742 Willow Bend, Austin, TX</p>
+            <div class="property-meta"><span>4 Beds</span><span>3 Baths</span><span>3,180 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/40-photo-1613977257363-707ba9348227-w900.jpg" alt="Luxury villa with pool at dusk">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$2,790,000</strong></div>
+            <h3>Marina Crest Villa</h3>
+            <p>52 Solana Drive, Miami, FL</p>
+            <div class="property-meta"><span>5 Beds</span><span>5 Baths</span><span>5,620 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/38-photo-1605276374104-dee2a0ed3cd6-w900.jpg" alt="Large suburban home with stone exterior">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$895,000</strong></div>
+            <h3>Stonebridge Family Estate</h3>
+            <p>9048 Cedar Glen, Charlotte, NC</p>
+            <div class="property-meta"><span>4 Beds</span><span>4 Baths</span><span>3,760 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/27-photo-1600585154526-990dced4db0d-w900.jpg" alt="Bright modern home interior with staircase">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$1,675,000</strong></div>
+            <h3>Northview Contemporary</h3>
+            <p>27 Ridge Hollow, Scottsdale, AZ</p>
+            <div class="property-meta"><span>5 Beds</span><span>4 Baths</span><span>4,280 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/46-photo-1628744448840-55bdb2497bd4-w900.jpg" alt="Modern white home with pool and patio">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$3,350,000</strong></div>
+            <h3>Cypress Bay Retreat</h3>
+            <p>12 Palmetto Key, Naples, FL</p>
+            <div class="property-meta"><span>6 Beds</span><span>6 Baths</span><span>6,140 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/17-photo-1600566752355-35792bedcfea-w900.jpg" alt="Luxury home exterior with driveway">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$1,080,000</strong></div>
+            <h3>Evergreen Lane House</h3>
+            <p>318 Evergreen Lane, Portland, OR</p>
+            <div class="property-meta"><span>4 Beds</span><span>3 Baths</span><span>3,020 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/42-photo-1613977257592-4871e5fcd7c4-w900.jpg" alt="Modern home with glass and wood exterior">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$2,180,000</strong></div>
+            <h3>Glasswood Hills Home</h3>
+            <p>66 Vista Ridge, Los Angeles, CA</p>
+            <div class="property-meta"><span>4 Beds</span><span>4 Baths</span><span>4,610 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/08-photo-1568605114967-8130f3a36994-w900.jpg" alt="Traditional family home with green lawn">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$740,000</strong></div>
+            <h3>Brookside Family Home</h3>
+            <p>509 Brookside Drive, Nashville, TN</p>
+            <div class="property-meta"><span>3 Beds</span><span>3 Baths</span><span>2,540 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/27-photo-1600585154526-990dced4db0d-w900.jpg" alt="Modern house with expansive windows">
+          <div class="property-body">
+            <div class="property-top"><span class="tag">For Sale</span><strong>$1,520,000</strong></div>
+            <h3>Summit Grove Residence</h3>
+            <p>77 Summit Grove, Boulder, CO</p>
+            <div class="property-meta"><span>4 Beds</span><span>3 Baths</span><span>3,440 sq ft</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section inventory-section" id="rent">
+      <div class="inventory-label">
+        <div>
+          <p class="eyebrow">Rent Properties</p>
+          <h2>10 homes for rent</h2>
+        </div>
+        <span>Rent / Lease</span>
+      </div>
+
+      <form class="search-panel inventory-search rent-search" data-target="#rent" aria-label="Rent property search">
+        <label>
+          <span>Location</span>
+          <input type="text" placeholder="City, neighborhood, ZIP" aria-label="Rent location">
+        </label>
+        <label>
+          <span>Property Type</span>
+          <select aria-label="Rent property type">
+            <option>Apartment</option>
+            <option>House</option>
+            <option>Townhome</option>
+            <option>Studio</option>
+          </select>
+        </label>
+        <label>
+          <span>Monthly Rent</span>
+          <select aria-label="Rent budget">
+            <option>All</option>
+            <option>$2k - $3.5k</option>
+            <option>$3.5k - $5k</option>
+            <option>$5k - $7k</option>
+            <option>$7k+</option>
+          </select>
+        </label>
+        <button type="submit">Search Rentals</button>
+      </form>
+      <p class="search-result-note" aria-live="polite"></p>
+
+      <div class="property-grid">
+        <article class="property-card" data-type="rent">
+          <img src="images/21-photo-1600566753190-17f0baa2a6c3-w900.jpg" alt="Bright luxury living room with large windows">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$5,850/mo</strong></div>
+            <h3>Riverfront Sky Apartment</h3>
+            <p>1890 Harbor Line, Seattle, WA</p>
+            <div class="property-meta"><span>3 Beds</span><span>2 Baths</span><span>1,940 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/12-photo-1600047509807-ba8f99d2cdde-w900.jpg" alt="Elegant rental home with landscaped front yard">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$4,200/mo</strong></div>
+            <h3>Maple Court Townhome</h3>
+            <p>118 Maple Court, Denver, CO</p>
+            <div class="property-meta"><span>3 Beds</span><span>3 Baths</span><span>2,160 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/19-photo-1600566753086-00f18fb6b3ea-w900.jpg" alt="Modern apartment kitchen and living area">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$3,150/mo</strong></div>
+            <h3>Parkline Loft Residence</h3>
+            <p>611 Market Street, Chicago, IL</p>
+            <div class="property-meta"><span>2 Beds</span><span>2 Baths</span><span>1,420 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/36-photo-1600607688969-a5bfcd646154-w900.jpg" alt="Stylish furnished apartment bedroom">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$2,650/mo</strong></div>
+            <h3>Hudson Studio Suite</h3>
+            <p>43 West 21st Street, New York, NY</p>
+            <div class="property-meta"><span>1 Bed</span><span>1 Bath</span><span>820 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/14-photo-1600210492486-724fe5c67fb0-w900.jpg" alt="Cozy luxury apartment living room">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$6,400/mo</strong></div>
+            <h3>Pacific View Penthouse</h3>
+            <p>806 Ocean Avenue, San Diego, CA</p>
+            <div class="property-meta"><span>3 Beds</span><span>3 Baths</span><span>2,480 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/30-photo-1600607687920-4e2a09cf159d-w900.jpg" alt="Open plan rental living room">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$3,900/mo</strong></div>
+            <h3>Willow Park Duplex</h3>
+            <p>240 Willow Park, Dallas, TX</p>
+            <div class="property-meta"><span>3 Beds</span><span>2 Baths</span><span>1,870 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/44-photo-1618221195710-dd6b41faaea6-w900.jpg" alt="Designer apartment interior with sofa">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$4,750/mo</strong></div>
+            <h3>Arts District Flat</h3>
+            <p>375 Gallery Row, Los Angeles, CA</p>
+            <div class="property-meta"><span>2 Beds</span><span>2 Baths</span><span>1,520 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/30-photo-1600607687920-4e2a09cf159d-w900.jpg" alt="Modern kitchen and dining rental interior">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$2,950/mo</strong></div>
+            <h3>Central Market Apartment</h3>
+            <p>84 Central Market, Phoenix, AZ</p>
+            <div class="property-meta"><span>2 Beds</span><span>2 Baths</span><span>1,310 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/23-photo-1600566753376-12c8ab7fb75b-w900.jpg" alt="Luxury rental bedroom with natural light">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$7,100/mo</strong></div>
+            <h3>Harbor Point Residence</h3>
+            <p>19 Harbor Point, Boston, MA</p>
+            <div class="property-meta"><span>4 Beds</span><span>3 Baths</span><span>2,820 sq ft</span></div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/34-photo-1600607688066-890987f18a86-w900.jpg" alt="Minimal modern rental living space">
+          <div class="property-body">
+            <div class="property-top"><span class="tag muted">For Rent</span><strong>$3,600/mo</strong></div>
+            <h3>Garden View Loft</h3>
+            <p>1407 Garden View, Atlanta, GA</p>
+            <div class="property-meta"><span>2 Beds</span><span>2 Baths</span><span>1,610 sq ft</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand" href="index.html">
+        <span class="brand-mark">H</span>
+        <span>Havenly Estates</span>
+      </a>
+      <p>Modern real estate advisory for buyers, sellers, and investors.</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="#buy">Buy</a>
+      <a href="#rent">Rent</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

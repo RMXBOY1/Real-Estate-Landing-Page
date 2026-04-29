@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A professional real estate landing page for premium homes, trusted agents, and property discovery.">
+  <title>Havenly Estates | Premium Real Estate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Havenly Estates home">
+        <span class="brand-mark">H</span>
+        <span>Havenly Estates</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#properties">Properties</a>
+        <a href="#services">Services</a>
+        <a href="#agents">Agents</a>
+        <a href="#neighborhoods">Neighborhoods</a>
+        <a href="#testimonials">Reviews</a>
+        <a class="nav-cta" href="#contact">Book a Tour</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Luxury home search">
+      <div class="hero-bg" role="img" aria-label="Modern luxury home exterior"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Premium homes. Local expertise.</p>
+        <h1>Find a home that fits the life you are building.</h1>
+        <p class="hero-copy">Explore curated homes, compare neighborhoods, and work with advisors who understand every detail from search to closing.</p>
+
+        <form class="search-panel" aria-label="Property search">
+          <label>
+            <span>Location</span>
+            <input type="text" placeholder="City, neighborhood, ZIP" aria-label="Location">
+          </label>
+          <label>
+            <span>Listing Type</span>
+            <select aria-label="Listing type" data-listing-type>
+              <option>All</option>
+              <option>Buy</option>
+              <option>Rent</option>
+            </select>
+          </label>
+          <label>
+            <span>Property Type</span>
+            <select aria-label="Property type">
+              <option>All</option>
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Townhome</option>
+            </select>
+          </label>
+          <label>
+            <span>Budget</span>
+            <select aria-label="Budget" data-budget-select>
+              <option>All</option>
+              <option>$450k - $750k</option>
+              <option>$750k - $1.2M</option>
+              <option>$1.2M - $2M</option>
+              <option>$2M+</option>
+            </select>
+          </label>
+          <button type="submit">Search Homes</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="stats band" aria-label="Company statistics">
+      <div class="stat">
+        <strong>$1.8B+</strong>
+        <span>Property value sold</span>
+      </div>
+      <div class="stat">
+        <strong>4,200+</strong>
+        <span>Happy homeowners</span>
+      </div>
+      <div class="stat">
+        <strong>18</strong>
+        <span>Prime markets served</span>
+      </div>
+      <div class="stat">
+        <strong>98%</strong>
+        <span>Client satisfaction</span>
+      </div>
+    </section>
+
+    <section class="section" id="properties">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Listings</p>
+          <h2>Swipe through selected homes</h2>
+        </div>
+        <a class="show-all-link" href="properties.html">Show all properties</a>
+      </div>
+      <p class="search-result-note home-search-note" aria-live="polite"></p>
+
+      <div class="property-slider" aria-label="Featured property preview">
+        <article class="property-card" data-type="sale">
+          <img src="images/32-photo-1600607687939-ce8a6c25118c-w900.jpg" alt="Contemporary home with warm exterior lighting">
+          <div class="property-body">
+            <div class="property-top">
+              <span class="tag">For Sale</span>
+              <strong>$1,245,000</strong>
+            </div>
+            <h3>Oakridge Modern Residence</h3>
+            <p>742 Willow Bend, Austin, TX</p>
+            <div class="property-meta">
+              <span>4 Beds</span>
+              <span>3 Baths</span>
+              <span>3,180 sq ft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/40-photo-1613977257363-707ba9348227-w900.jpg" alt="Luxury villa with pool at dusk">
+          <div class="property-body">
+            <div class="property-top">
+              <span class="tag">For Sale</span>
+              <strong>$2,790,000</strong>
+            </div>
+            <h3>Marina Crest Villa</h3>
+            <p>52 Solana Drive, Miami, FL</p>
+            <div class="property-meta">
+              <span>5 Beds</span>
+              <span>5 Baths</span>
+              <span>5,620 sq ft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/21-photo-1600566753190-17f0baa2a6c3-w900.jpg" alt="Bright luxury living room with large windows">
+          <div class="property-body">
+            <div class="property-top">
+              <span class="tag muted">For Rent</span>
+              <strong>$5,850/mo</strong>
+            </div>
+            <h3>Riverfront Sky Apartment</h3>
+            <p>1890 Harbor Line, Seattle, WA</p>
+            <div class="property-meta">
+              <span>3 Beds</span>
+              <span>2 Baths</span>
+              <span>1,940 sq ft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="sale">
+          <img src="images/38-photo-1605276374104-dee2a0ed3cd6-w900.jpg" alt="Large suburban home with stone exterior">
+          <div class="property-body">
+            <div class="property-top">
+              <span class="tag">For Sale</span>
+              <strong>$895,000</strong>
+            </div>
+            <h3>Stonebridge Family Estate</h3>
+            <p>9048 Cedar Glen, Charlotte, NC</p>
+            <div class="property-meta">
+              <span>4 Beds</span>
+              <span>4 Baths</span>
+              <span>3,760 sq ft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card" data-type="rent">
+          <img src="images/12-photo-1600047509807-ba8f99d2cdde-w900.jpg" alt="Elegant rental home with landscaped front yard">
+          <div class="property-body">
+            <div class="property-top">
+              <span class="tag muted">For Rent</span>
+              <strong>$4,200/mo</strong>
+            </div>
+            <h3>Maple Court Townhome</h3>
+            <p>118 Maple Court, Denver, CO</p>
+            <div class="property-meta">
+              <span>3 Beds</span>
+              <span>3 Baths</span>
+              <span>2,160 sq ft</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="services">
+      <div class="split-media">
+        <img src="images/06-photo-1560518883-ce09059eeffa-w1000.jpg" alt="Real estate agent handing keys to a buyer">
+      </div>
+      <div class="split-content">
+        <p class="eyebrow">How We Help</p>
+        <h2>Guidance for every move in the market</h2>
+        <p>From first showings to final signatures, our team brings clean data, sharp negotiation, and calm process management to your purchase or sale.</p>
+        <div class="service-list">
+          <div>
+            <span class="icon">01</span>
+            <h3>Curated Search</h3>
+            <p>See only homes that match your goals, timing, and lifestyle priorities.</p>
+          </div>
+          <div>
+            <span class="icon">02</span>
+            <h3>Pricing Strategy</h3>
+            <p>Make confident offers or list at the right price with neighborhood-level analysis.</p>
+          </div>
+          <div>
+            <span class="icon">03</span>
+            <h3>Closing Support</h3>
+            <p>Coordinate inspections, documents, lenders, and deadlines with one clear plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process">
+      <div class="section-head center">
+        <div>
+          <p class="eyebrow">Our Process</p>
+          <h2>A clearer path from search to keys</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article>
+          <span>1</span>
+          <h3>Define the brief</h3>
+          <p>We map your budget, lifestyle, location priorities, and must-have details before the search begins.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Tour with context</h3>
+          <p>Every showing includes local pricing insight, resale considerations, and neighborhood tradeoffs.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Negotiate with data</h3>
+          <p>We prepare offers and counteroffers using recent comps, demand signals, and seller motivation.</p>
+        </article>
+        <article>
+          <span>4</span>
+          <h3>Close with confidence</h3>
+          <p>Inspections, financing, appraisals, and paperwork are tracked in one simple closing plan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section agents" id="agents">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Meet The Team</p>
+          <h2>Local advisors with sharp market instincts</h2>
+        </div>
+        <a class="text-link" href="#contact">Schedule a consultation</a>
+      </div>
+
+      <div class="agent-grid">
+        <article class="agent-card">
+          <img src="images/09-photo-1573496359142-b8d87734a5a2-w700.jpg" alt="Portrait of senior real estate advisor Elena Brooks">
+          <div>
+            <h3>Elena Brooks</h3>
+            <p>Luxury Buyer Advisor</p>
+            <span>12 years experience</span>
+          </div>
+        </article>
+        <article class="agent-card">
+          <img src="images/05-photo-1560250097-0b93528c311a-w700.jpg" alt="Portrait of listing strategist Marcus Lee">
+          <div>
+            <h3>Marcus Lee</h3>
+            <p>Listing Strategist</p>
+            <span>340 homes sold</span>
+          </div>
+        </article>
+        <article class="agent-card">
+          <img src="images/10-photo-1580489944761-15a19d654956-w700.jpg" alt="Portrait of relocation specialist Priya Shah">
+          <div>
+            <h3>Priya Shah</h3>
+            <p>Relocation Specialist</p>
+            <span>18 neighborhoods covered</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section calculator-section" aria-label="Mortgage estimate calculator">
+      <div class="calculator-copy">
+        <p class="eyebrow">Plan Ahead</p>
+        <h2>Estimate your monthly payment</h2>
+        <p>Adjust the numbers to get a quick planning estimate before you start touring homes.</p>
+      </div>
+
+      <form class="calculator" aria-label="Mortgage calculator">
+        <label>
+          <span>Home Price</span>
+          <input id="homePrice" type="number" min="50000" value="850000">
+        </label>
+        <label>
+          <span>Down Payment</span>
+          <input id="downPayment" type="number" min="0" value="170000">
+        </label>
+        <label>
+          <span>Interest Rate</span>
+          <input id="interestRate" type="number" min="0" step="0.01" value="6.25">
+        </label>
+        <label>
+          <span>Loan Term</span>
+          <select id="loanTerm">
+            <option value="30">30 years</option>
+            <option value="20">20 years</option>
+            <option value="15">15 years</option>
+          </select>
+        </label>
+        <output class="payment-output" for="homePrice downPayment interestRate loanTerm">
+          <span>Estimated payment</span>
+          <strong id="paymentResult">$0/mo</strong>
+        </output>
+      </form>
+    </section>
+
+    <section class="section neighborhoods" id="neighborhoods">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Neighborhoods</p>
+          <h2>Explore places with real character</h2>
+        </div>
+        <a class="text-link" href="#contact">Ask for a local guide</a>
+      </div>
+
+      <div class="neighborhood-grid">
+        <article>
+          <img src="images/03-photo-1518005020951-eccb494ad742-w700.jpg" alt="Downtown city skyline">
+          <div>
+            <h3>Downtown Core</h3>
+            <p>Dining, transit, skyline views</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/01-photo-1449824913935-59a10b8d2000-w700.jpg" alt="Tree-lined residential street">
+          <div>
+            <h3>West Garden</h3>
+            <p>Quiet streets, schools, parks</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/02-photo-1500530855697-b586d89ba3ee-w700.jpg" alt="Home patio overlooking greenery">
+          <div>
+            <h3>Lakeside Hills</h3>
+            <p>Views, trails, larger lots</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section-head center">
+        <div>
+          <p class="eyebrow">Client Stories</p>
+          <h2>Trusted by buyers and sellers</h2>
+        </div>
+      </div>
+      <div class="testimonial-grid">
+        <figure>
+          <blockquote>Havenly helped us compare homes clearly, move quickly, and still feel completely in control. The whole process felt expertly managed.</blockquote>
+          <figcaption>
+            <strong>Maya R.</strong>
+            <span>Buyer in Austin</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <blockquote>We sold above asking in nine days. Their pricing advice, staging plan, and negotiation were exactly what we needed.</blockquote>
+          <figcaption>
+            <strong>Daniel K.</strong>
+            <span>Seller in Miami</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Questions</p>
+          <h2>What clients ask before they begin</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>How soon should I talk to an agent?</summary>
+          <p>Start as soon as you are thinking seriously. Early guidance helps you understand financing, neighborhoods, timing, and realistic pricing.</p>
+        </details>
+        <details>
+          <summary>Can you help if I am buying and selling at the same time?</summary>
+          <p>Yes. We coordinate pricing, listing prep, offer timing, contingencies, and temporary housing options when needed.</p>
+        </details>
+        <details>
+          <summary>Do you work with investors?</summary>
+          <p>Yes. We support rental analysis, appreciation potential, renovation considerations, and property comparisons for long-term holds.</p>
+        </details>
+        <details>
+          <summary>Is the consultation free?</summary>
+          <p>Yes. The first consultation is a no-pressure strategy call to understand your goals and recommend a practical next step.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="cta-content">
+        <p class="eyebrow">Start Today</p>
+        <h2>Ready to see what is available?</h2>
+        <p>Tell us what you are looking for and a local advisor will prepare a tailored shortlist.</p>
+      </div>
+      <form class="contact-form" aria-label="Contact form">
+        <input type="text" name="name" placeholder="Full name" aria-label="Full name" required>
+        <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
+        <input type="tel" name="phone" placeholder="Phone number" aria-label="Phone number">
+        <select name="timeline" aria-label="Buying timeline">
+          <option>Buying timeline</option>
+          <option>Immediately</option>
+          <option>1-3 months</option>
+          <option>3-6 months</option>
+          <option>Just researching</option>
+        </select>
+        <textarea name="message" placeholder="What kind of home are you looking for?" aria-label="Message"></textarea>
+        <button type="submit">Request Consultation</button>
+        <p class="form-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand" href="#top">
+        <span class="brand-mark">H</span>
+        <span>Havenly Estates</span>
+      </a>
+      <p>Modern real estate advisory for buyers, sellers, and investors.</p>
+    </div>
+    <form class="newsletter" aria-label="Newsletter signup">
+      <label for="newsletterEmail">Market updates</label>
+      <div>
+        <input id="newsletterEmail" type="email" placeholder="Email address" aria-label="Email address">
+        <button type="submit">Join</button>
+      </div>
+    </form>
+    <div class="footer-links">
+      <a href="#properties">Listings</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
